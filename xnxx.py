@@ -3,109 +3,72 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Video Zone - Watch Now</title>
-<style>body{margin:0;background:#0f0f0f;color:#fff;font-family:Arial}
-header{background:#000;padding:15px 20px;display:flex;justify-content:space-between;align-items:center}
-header h1{color:#ff0000;margin:0;font-size:24px}
-header input{padding:8px;width:200px;border-radius:20px;border:none}
-.menu{padding:10px 20px;display:flex;gap:10px}
-.menu button{background:#222;color:#fff;border:none;padding:8px 15px;border-radius:20px;cursor:pointer}
-.menu button:hover{background:red}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:15px;padding:20px}
-.card{background:#1a1a1a;border-radius:10px;overflow:hidden}
-.card img{width:100%;height:140px;object-fit:cover}
-.card-body{padding:12px}
-.card-body h3{margin:0 0 5px 0;font-size:16px}
-.card-body p{color:#aaa;font-size:13px;margin:0 0 10px 0}
-.watch{display:block;text-align:center;background:red;color:#fff;text-decoration:none;padding:10px;border-radius:6px;font-weight:bold}
-.watch:hover{background:#c00}
-.live-banner {
-    width: 100%;
-    max-width: 350px;
-    height: 150px;
-    object-fit: cover;
-    display: block;
-    margin: 10px auto;
-    border-radius: 8px;
-}
+<title>VIDEO.com</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#00008B;font-family:Arial;color:#fff}
+.top{background:#000080;padding:10px 15px;display:flex;align-items:center;gap:15px;flex-wrap:wrap}
+.logo{font-size:28px;font-weight:900;color:#fff}
+.logo span{color:#00BFFF}
+.logo small{display:block;font-size:11px;font-weight:normal;color:#ddd}
+.search{display:flex;flex:1;max-width:500px}
+.search input{flex:1;padding:9px;border:2px solid #00BFFF;outline:none}
+.search button{background:#0066FF;color:#fff;border:none;padding:9px 15px;cursor:pointer;font-weight:bold}
+.right{margin-left:auto;font-size:13px;display:flex;gap:15px}
+.nav{background:#0066FF;display:flex;gap:5px;padding:0 10px;overflow-x:auto;white-space:nowrap}
+.nav a{color:#fff;text-decoration:none;padding:10px 12px;font-size:14px;font-weight:bold}
+.nav a:hover{background:#0052cc}
+.wrap{max-width:900px;margin:0 auto;padding:0 15px}
+.title{padding:15px 0;font-size:18px;color:yellow;font-weight:bold;display:flex;justify-content:space-between}
+.title span{color:#fff;font-size:13px}
+.line{border-bottom:2px solid #00BFFF;margin-bottom:15px}
+.box{background:#0000A0;border:1px solid #4d8dff;padding:25px;text-align:center;border-radius:8px}
+.live-banner{display:block;width:100%;max-width:600px;height:auto;margin:0 auto 20px;border-radius:8px}
+.watch-btn{display:inline-block;background:#FF0000;color:#fff;text-decoration:none;padding:14px 40px;font-size:18px;font-weight:900;border-radius:30px}
+.watch-btn:hover{background:#cc0000}
+.note{margin-top:15px;font-size:13px;color:#aaa}
+.footer{text-align:center;padding:20px;color:#ccc;font-size:13px}
+@media(max-width:600px){.right{display:none}.logo{font-size:22px}.box{padding:15px}.live-banner{max-width:100%}}
 </style>
 </head>
 <body>
-
-<header>
-<h1>VIDEO ZONE</h1>
-<input type="text" placeholder="Search Video...">
-</header>
-
-<div class="menu">
-<button>All</button>
-<button>Movie</button>
-<button>Sports</button>
-<button>Funny</button>
+<div class="top">
+<div class="logo">XNXX<span>HD</span>.COM
+<small>Watch Long Videos for FREE</small>
 </div>
-
-<div class="grid">
-
-<!-- 1 নম্বর ভিডিও - এখানে তোমার লিংক বসাও -->
-<div class="card">
-<img src="https://via.placeholder.com/400x220?text=Video+1" alt="video">
-<div class="card-body">
-<h3>ভিডিওর নাম এখানে লিখো ১</h3>
-<p>10K views • 2 days ago</p>
-<a class="watch" href="https://asiafilm.org/4/b28cdca7d084e9c576c6376efc4b9b9c" target="_blank">▶ Watch Now</a>
+<div class="search">
+<input type="text" placeholder="Search video...">
+<button>Search</button>
+</div>
+<div class="right">
+<span>Language 🇬🇧 ▼</span>
+<span>Content 🇧🇩 ▼</span>
 </div>
 </div>
 
-<!-- 2 নম্বর ভিডিও -->
-<div class="card">
-<img src="https://via.placeholder.com/400x220?text=Video+2" alt="video">
-<div class="card-body">
-<h3>ভিডিওর নাম এখানে লিখো ২</h3>
-<p>25K views • 1 day ago</p>
-<a class="watch" href="https://google.com" target="_blank">▶ Watch Now</a>
-</div>
-</div>
-
-<!-- 3 নম্বর ভিডিও -->
-<div class="card">
-<img src="https://via.placeholder.com/400x220?text=Video+3" alt="video">
-<div class="card-body">
-<h3>ভিডিওর নাম এখানে লিখো ৩</h3>
-<p>50K views • 5 hours ago</p>
-<a class="watch" href="https://google.com" target="_blank">▶ Watch Now</a>
-</div>
+<div class="nav">
+<a href="#">☰</a>
+<a href="#">BEST OF</a>
+<a href="#">HITS</a>
+<a href="#">TAGS</a>
+<a href="#">PICTURES</a>
+<a href="#">LIVE</a>
+<a href="#">STORIES</a>
+<a href="#">FORUM</a>
+<a href="#">STARS</a>
+<a href="#">GAMES</a>
+<a href="#">UPLOAD</a>
 </div>
 
-<!-- 4 নম্বর ভিডিও -->
-<div class="card">
-<img src="https://via.placeholder.com/400x220?text=Video+4" alt="video">
-<div class="card-body">
-<h3>ভিডিওর নাম এখানে লিখো ৪</h3>
-<p>8K views • 1 week ago</p>
-<a class="watch" href="https://google.com" target="_blank">▶ Watch Now</a>
-</div>
-</div>
+<div class="wrap">
+<div class="title"><span>Results for : video</span><span>🚩 Report</span></div>
+<div class="line"></div>
 
+<div class="box">
+<img src="ff.webp" alt="Live Video" class="live-banner">
+<a class="watch-btn" href="https://asiafilm.org/4/b28cdca7d084e9c576c6376efc4b9b9c" target="_blank" rel="noopener noreferrer">▶ WATCH NOW</a>
+</div>
 </div>
 
 </body>
 </html>
-<title>Watch Soccer Manchester United 2026 Live Online Free</title>
-
-<meta http-equiv="Refresh" content="0; url=https://auctionr.org/4/2885ee3e4689c3803176c810ee5487c4
-" />
-
-   <!-- Histats.com  (div with counter) --><div id="histats_counter"></div>
-<!-- Histats.com  START  (aync)-->
-<script type="text/javascript">var _Hasync= _Hasync|| [];
-_Hasync.push(['Histats.start', '1,4307156,4,1,120,40,00010000']);
-_Hasync.push(['Histats.fasi', '1']);
-_Hasync.push(['Histats.track_hits', '']);
-(function() {
-var hs = document.createElement('script'); hs.type = 'text/javascript'; hs.async = true;
-hs.src = ('//s10.histats.com/js15_as.js');
-(document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(hs);
-})();</script>
-<noscript><a href="/" target="_blank"><img  src="//sstatic1.histats.com/0.gif?4307156&101" alt="web statistic" border="0"></a></noscript>
-<!-- Histats.com  END  -->
-
