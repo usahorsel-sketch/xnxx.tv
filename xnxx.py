@@ -4,8 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Video Zone - Watch Now</title>
-<style>
-body{margin:0;background:#0f0f0f;color:#fff;font-family:Arial}
+<style>body{margin:0;background:#0f0f0f;color:#fff;font-family:Arial}
 header{background:#000;padding:15px 20px;display:flex;justify-content:space-between;align-items:center}
 header h1{color:#ff0000;margin:0;font-size:24px}
 header input{padding:8px;width:200px;border-radius:20px;border:none}
